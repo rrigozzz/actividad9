@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<HTML lang="es">
+
+<head>
+
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Facturador con Envío</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+
+
+<body>
+
+ <h1>Mini Facturador con Envío</h1>
+
+    <!-- Sección de login -->
+    <section id="login">
+        <h2>Iniciar Sesión</h2>
+        <label>Usuario:</label>
+        <input type="text" id="usuario"><br><br>
+
+        <label>Contraseña:</label>
+        <input type="password" id="contrasena"><br><br>
+
+        <button onclick="iniciarSesion()">Ingresar</button>
+    </section>
+
+    <!-- Sección principal (oculta al inicio) -->
+    <section id="facturador" style="display:none;">
+        <h2>Generador de Factura</h2>
+ <img src="img/productos.jpg" width="300" alt="Productos"><br><br>
+
+        <h3>Seleccione los productos:</h3>
+        <input type="checkbox" class="producto" value="10"> Galletas Q10<br>
+        <input type="checkbox" class="producto" value="8"> Refresco Q8<br>
+        <input type="checkbox" class="producto" value="6"> Pan Q6<br>
+        <input type="checkbox" class="producto" value="12"> Jugo Q12<br>
+        <input type="checkbox" class="producto" value="15"> Pastelito Q15<br><br>
+
+        <label>Cantidad:</label>
+        <select id="cantidad">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+        </select><br><br>
+
+        <h3>Seleccione zona de envío:</h3>
+        <input type="radio" name="zona" value="10" checked> Zonas 1-5 (Q10)<br>
+        <input type="radio" name="zona" value="15"> Zonas 6-10 (Q15)<br>
+        <input type="radio" name="zona" value="25"> Fuera de ciudad (Q25)<br><br>
+
+        <button onclick="generarFactura()">Generar Factura</button>
+        <button onclick="limpiarCampos()">Limpiar</button>
+        <button onclick="cerrarSesion()">Salir</button><br><br>
+
+        <h3>Factura generada:</h3>
+        <textarea id="resultado" rows="8" cols="50" readonly></textarea><br><br>
+
+        <h3>Video de ejemplo:</h3>
+        <video width="400" controls>
+            <source src="video/envio.mp4" type="video/mp4">
+        </video>
+    </section>
+</body>
+</html>

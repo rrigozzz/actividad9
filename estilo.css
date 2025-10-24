@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: #007bff;
+    color: white;
+    padding: 15px 0;
+    margin: 0;
+}
+
+section {
+    background-color: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+h2 {
+    color: #007bff;
+}
+
+/* ===== FORMULARIOS ===== */
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+    width: 80%;
+    padding: 6px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ===== TEXTAREA ===== */
+textarea {
+    resize: none;
+    background-color: #f9f9f9;
+    font-family: monospace;
+}
+
+/* ===== IMÁGENES Y VIDEO ===== */
+img {
+    border-radius: 10px;
+    box-shadow: 0 0 5px gray;
+}
+
+video {
+    border-radius: 10px;
+    box-shadow: 0 0 5px gray;
+    margin-top: 10px;
+}
